@@ -17,3 +17,6 @@ img_classifier/
 ├── model.pt            # Saved model weights (gitignored)
 ├── .gitignore
 └── requirements.txt    # Optional environment snapshot
+
+
+ResNet-18 (Residual Network, 18 layers) is a convolutional neural network (CNN) architecture designed to recognize images without losing signal as the network gets deeper. In your img_classifier project, it acts as the visual feature extractor behind train.py, predict.py, and sort_inbox.py
